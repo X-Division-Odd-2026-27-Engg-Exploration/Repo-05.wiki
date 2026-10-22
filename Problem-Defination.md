@@ -1,1 +1,0 @@
-There is a need for a low-cost, compact and intelligent spice-drying system that can automatically monitor and control drying conditions to achieve more consistent drying while reducing manual intervention, overheating and unnecessary energy consumption.
