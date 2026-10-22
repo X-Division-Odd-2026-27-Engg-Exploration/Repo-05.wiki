@@ -1,7 +1,0 @@
-| Sl. No. | Questions | Answers | Objectives | Constraints | Functions |
-| --- | --- | --- | --- | --- | --- |
-| 1 | How can we dry spices to shelf-stable moisture without case hardening or heat damage? | Use AI-based closed-loop drying to achieve safe moisture levels while preserving essential oils, pigments, and bioactives. | Achieve shelf-stable moisture. | Temperature limited to 50–60°C. | Monitor humidity, airflow, weight loss, and color continuously. |
-| 2 | What constraints must the system meet? | Control temperature, meet food-grade standards, resist corrosive aerosols, and use limited power. | Prevent case hardening and heat damage. | SS304/SS316 stainless steel; IP65 protection; limited power use. | Use machine learning to estimate drying rates. |
-| 3 | What key functions must the machine perform? | Sense conditions, estimate drying progress, and control airflow, heating, and exhaust. | Preserve essential oils, pigments, and bioactives. | IP65 protection against spice aerosols. | Control variable-speed fans, PWM heaters, and exhaust dampers. |
-| 4 | What material ensures food-grade compliance? | Use SS304/SS316 stainless steel to resist corrosion. | Enable AI-based closed-loop operation. | Suitable for low-power decentralized farms. | Recirculate air and recover heat through dehumidification.
- |
